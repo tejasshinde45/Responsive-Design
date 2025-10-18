@@ -1,0 +1,19 @@
+@font-face {
+    font-family: chill1;
+    src: url(/Chillax-Regular.woff);
+}
+
+@font-face {
+    font-family: chill2;
+    src: url(/chill1.woff2);
+}
+
+@font-face {
+    font-family: chill3;
+    src: url(/Satoshi-Light.woff);
+}
+
+@font-face {
+    font-family: thin;
+    src: url(/Poppins-ThinItalic.ttf);
+}
